@@ -7,3 +7,6 @@ next-env.d.ts
 .vercel
 npm-debug.log*
 /instagram/
+
+# next dev tarafından üretilir
+AGENTS.md
